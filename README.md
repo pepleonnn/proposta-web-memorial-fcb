@@ -1,1 +1,3 @@
-# proposta-web-memorial-fcb
+# Proposta de canvis al web
+
+Memorial FC Barcelona. Document de proposta, per revisar.
