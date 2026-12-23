@@ -153,7 +153,7 @@ html{background:#05060f}body{margin:0;font-family:Barlow,system-ui,sans-serif}
 </section>
 </div></div>
 <script>
-function fit(){var w=document.getElementById('wrap'),o=document.getElementById('outer');var s=Math.min(1,document.documentElement.clientWidth/1400);w.style.transform='scale('+s+')';w.style.marginLeft=Math.max(0,(document.documentElement.clientWidth-1400*s)/2)+'px';o.style.height=(w.offsetHeight*s)+'px';o.style.overflow='hidden'}
+function fit(){var w=document.getElementById('wrap'),o=document.getElementById('outer');var s=Math.min(0.7,document.documentElement.clientWidth/1400);w.style.transform='scale('+s+')';w.style.marginLeft=Math.max(0,(document.documentElement.clientWidth-1400*s)/2)+'px';o.style.height=(w.offsetHeight*s)+'px';o.style.overflow='hidden'}
 addEventListener('resize',fit);addEventListener('load',fit);fit();
 </script>
 </body></html>
